@@ -65,6 +65,4 @@ The program waits 5 seconds between screenshots and continues running until inte
 
 To stop the program, press `Ctrl + C` in the terminal.
 
-## Note
 
-This project was developed for learning Python automation and working with screenshot capture functionality.
